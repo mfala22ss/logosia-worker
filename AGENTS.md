@@ -41,8 +41,9 @@ The same reasoning covers per-stage `limit` values: they bound how much a single
 run can write. Do not raise them to clear a backlog.
 
 ### Do not change source policy to fix a bug
-Which outlets Logosia carries is an editorial decision: premium/tier-1 plus roughly
-the top five per country, never the full list. Fixing a **broken feed URL** for a
+Which outlets Logosia carries is an editorial decision. Since 2026-12-01 (owner's
+instruction): the premium feeds, every feed for USA, RUS and CHN, and 2 outlets per
+other country, never the full list. Fixing a **broken feed URL** for a
 source already on the list is in scope. Adding or removing outlets is not — that is
 the owner's call, whatever a failing check seems to suggest.
 
