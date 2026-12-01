@@ -179,22 +179,6 @@
     ]
   },
   {
-    "name": "Deutsche Welle",
-    "url": "https://rss.dw.com/rdf/rss-en-all",
-    "origin": "[DEU]",
-    "language": "en",
-    "bias": 0,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 2,
-    "focus": [
-      "geopolitical",
-      "political",
-      "economic",
-      "technology"
-    ]
-  },
-  {
     "name": "Politico EU",
     "url": "https://www.politico.eu/feed/",
     "origin": "[BEL]",
@@ -207,21 +191,6 @@
       "political",
       "economic",
       "corporate"
-    ]
-  },
-  {
-    "name": "Irish Times",
-    "url": "https://www.irishtimes.com/cmlink/news-1.1319192",
-    "origin": "[IRL]",
-    "language": "en",
-    "bias": -1,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical"
     ]
   },
   {
@@ -273,38 +242,6 @@
     ]
   },
   {
-    "name": "ABC Australia",
-    "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
-    "origin": "[AUS]",
-    "language": "en",
-    "bias": -1,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "health"
-    ]
-  },
-  {
-    "name": "Yonhap Korea",
-    "url": "https://en.yna.co.kr/RSS/news.xml",
-    "origin": "[KOR]",
-    "language": "en",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "corporate"
-    ]
-  },
-  {
     "name": "CBC Canada",
     "url": "https://www.cbc.ca/cmlink/rss-world",
     "origin": "[CAN]",
@@ -318,21 +255,6 @@
       "geopolitical",
       "economic",
       "health"
-    ]
-  },
-  {
-    "name": "Buenos Aires Herald",
-    "url": "https://buenosairesherald.com/feed/",
-    "origin": "[ARG]",
-    "language": "en",
-    "bias": 0,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical"
     ]
   },
   {
@@ -462,38 +384,6 @@
       "geopolitical",
       "political",
       "economic",
-      "corporate"
-    ]
-  },
-  {
-    "name": "The Hindu",
-    "url": "https://www.thehindu.com/news/international/feeder/default.rss",
-    "origin": "[IND]",
-    "language": "en",
-    "bias": -1,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "geopolitical",
-      "political",
-      "economic"
-    ]
-  },
-  {
-    "name": "CNA Singapore",
-    "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
-    "origin": "[SGP]",
-    "language": "en",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "geopolitical",
-      "political",
-      "economic",
-      "financial",
       "corporate"
     ]
   },
@@ -630,20 +520,6 @@
     ]
   },
   {
-    "name": "Times of Israel",
-    "url": "https://www.timesofisrael.com/rss",
-    "origin": "[ISR]",
-    "language": "en",
-    "bias": 1,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "Haaretz",
     "url": "https://news.google.com/rss/search?q=site:haaretz.com&hl=en-US&gl=US&ceid=US:en",
     "origin": "[ISR]",
@@ -655,39 +531,6 @@
     "focus": [
       "political",
       "geopolitical"
-    ]
-  },
-  {
-    "name": "The National UAE",
-    "url": "https://news.google.com/rss/search?q=site:thenationalnews.com&hl=en-US&gl=US&ceid=US:en",
-    "origin": "[UAE]",
-    "language": "en",
-    "bias": 1,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "financial",
-      "energy"
-    ]
-  },
-  {
-    "name": "Gulf News",
-    "url": "https://news.google.com/rss/search?q=site:gulfnews.com&hl=en-US&gl=US&ceid=US:en",
-    "origin": "[UAE]",
-    "language": "en",
-    "bias": 1,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "financial",
-      "energy"
     ]
   },
   {
@@ -740,23 +583,6 @@
     ]
   },
   {
-    "name": "The Korea Herald",
-    "url": "https://news.google.com/rss/search?q=site:koreaherald.com&hl=en-US&gl=US&ceid=US:en",
-    "origin": "[KOR]",
-    "language": "en",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "corporate",
-      "technology",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "The Hindu Business Line",
     "url": "https://news.google.com/rss/search?q=site:thehindubusinessline.com&hl=en-IN&gl=IN&ceid=IN:en",
     "origin": "[IND]",
@@ -770,22 +596,6 @@
       "economic",
       "corporate",
       "technology"
-    ]
-  },
-  {
-    "name": "Bangkok Post",
-    "url": "https://news.google.com/rss/search?q=site:bangkokpost.com&hl=en-US&gl=US&ceid=US:en",
-    "origin": "[THA]",
-    "language": "en",
-    "bias": 0,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "corporate",
-      "geopolitical"
     ]
   },
   {
@@ -834,22 +644,6 @@
       "economic",
       "corporate",
       "technology"
-    ]
-  },
-  {
-    "name": "El Espectador",
-    "url": "https://news.google.com/rss/search?q=site:elespectador.com&hl=es-419&gl=CO&ceid=CO:es-419",
-    "origin": "[COL]",
-    "language": "es",
-    "bias": -1,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical",
-      "corporate"
     ]
   },
   {
@@ -1063,35 +857,6 @@
     ]
   },
   {
-    "name": "IAEA",
-    "url": "https://www.iaea.org/feeds/topnews",
-    "origin": "[INT]",
-    "language": "en",
-    "bias": 0,
-    "factual": 10,
-    "credibility": 10,
-    "tier": 1,
-    "focus": [
-      "energy",
-      "geopolitical",
-      "technology"
-    ]
-  },
-  {
-    "name": "WHO",
-    "url": "https://www.who.int/rss-feeds/news-english.xml",
-    "origin": "[INT]",
-    "language": "en",
-    "bias": 0,
-    "factual": 10,
-    "credibility": 10,
-    "tier": 1,
-    "focus": [
-      "health",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "TechCrunch",
     "url": "https://techcrunch.com/feed/",
     "origin": "[USA]",
@@ -1137,38 +902,6 @@
     ]
   },
   {
-    "name": "Hong Kong Free Press",
-    "url": "https://hongkongfp.com/feed/",
-    "origin": "[HKG]",
-    "language": "en",
-    "bias": -1,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "corporate",
-      "economic"
-    ]
-  },
-  {
-    "name": "VnExpress English",
-    "url": "https://e.vnexpress.net/rss/news.rss",
-    "origin": "[VNM]",
-    "language": "en",
-    "bias": 2,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "corporate",
-      "technology"
-    ]
-  },
-  {
     "name": "Philippine Daily Inquirer",
     "url": "https://newsinfo.inquirer.net/feed",
     "origin": "[PHL]",
@@ -1202,22 +935,6 @@
     ]
   },
   {
-    "name": "Rappler",
-    "url": "https://www.rappler.com/feed/",
-    "origin": "[PHL]",
-    "language": "en",
-    "bias": -1,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "corporate",
-      "technology"
-    ]
-  },
-  {
     "name": "La Repubblica",
     "url": "https://news.google.com/rss/search?q=site:repubblica.it&hl=it&gl=IT&ceid=IT:it",
     "origin": "[ITA]",
@@ -1230,23 +947,6 @@
       "political",
       "geopolitical",
       "economic",
-      "corporate"
-    ]
-  },
-  {
-    "name": "Corriere della Sera",
-    "url": "https://news.google.com/rss/search?q=site:corriere.it&hl=it&gl=IT&ceid=IT:it",
-    "origin": "[ITA]",
-    "language": "it",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "financial",
       "corporate"
     ]
   },
@@ -1299,55 +999,6 @@
     ]
   },
   {
-    "name": "El Financiero Mexico",
-    "url": "https://news.google.com/rss/search?q=site:elfinanciero.com.mx&hl=es-419&gl=MX&ceid=MX:es-419",
-    "origin": "[MEX]",
-    "language": "es",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate",
-      "technology"
-    ]
-  },
-  {
-    "name": "Folha de São Paulo",
-    "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
-    "origin": "[BRA]",
-    "language": "pt",
-    "bias": -1,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "corporate"
-    ]
-  },
-  {
-    "name": "Today Online Singapore",
-    "url": "https://www.todayonline.com/feed",
-    "origin": "[SGP]",
-    "language": "en",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "technology",
-      "health",
-      "corporate"
-    ]
-  },
-  {
     "name": "Radio New Zealand",
     "url": "https://www.rnz.co.nz/rss/news.xml",
     "origin": "[NZL]",
@@ -1361,93 +1012,6 @@
       "economic",
       "health",
       "geopolitical"
-    ]
-  },
-  {
-    "name": "Le Monde Santé",
-    "url": "https://www.lemonde.fr/sante/rss_full.xml",
-    "origin": "[FRA]",
-    "language": "fr",
-    "bias": -1,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 2,
-    "focus": [
-      "health"
-    ]
-  },
-  {
-    "name": "Le Monde Sciences",
-    "url": "https://www.lemonde.fr/sciences/rss_full.xml",
-    "origin": "[FRA]",
-    "language": "fr",
-    "bias": -1,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 2,
-    "focus": [
-      "technology",
-      "health"
-    ]
-  },
-  {
-    "name": "ABC Australia Health",
-    "url": "https://www.abc.net.au/news/feed/51892/rss.xml",
-    "origin": "[AUS]",
-    "language": "en",
-    "bias": -1,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 2,
-    "focus": [
-      "health"
-    ]
-  },
-  {
-    "name": "NHK World Japan",
-    "url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
-    "origin": "[JPN]",
-    "language": "en",
-    "bias": 0,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical",
-      "technology",
-      "health"
-    ]
-  },
-  {
-    "name": "The Korea Economic Daily",
-    "url": "https://news.google.com/rss/search?q=site:kedglobal.com&hl=en-US&gl=US&ceid=US:en",
-    "origin": "[KOR]",
-    "language": "en",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate",
-      "technology"
-    ]
-  },
-  {
-    "name": "Folha Tecnologia",
-    "url": "https://feeds.folha.uol.com.br/tec/rss091.xml",
-    "origin": "[BRA]",
-    "language": "pt",
-    "bias": -1,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "technology",
-      "corporate"
     ]
   },
   {
@@ -1481,54 +1045,6 @@
       "economic",
       "corporate",
       "financial"
-    ]
-  },
-  {
-    "name": "Hurriyet Ekonomi",
-    "url": "https://news.google.com/rss/search?q=site:hurriyet.com.tr+ekonomi&hl=tr&gl=TR&ceid=TR:tr",
-    "origin": "[TUR]",
-    "language": "tr",
-    "bias": 1,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate",
-      "energy"
-    ]
-  },
-  {
-    "name": "VnExpress Business",
-    "url": "https://e.vnexpress.net/rss/business.rss",
-    "origin": "[VNM]",
-    "language": "en",
-    "bias": 2,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate",
-      "technology"
-    ]
-  },
-  {
-    "name": "BusinessWorld Philippines",
-    "url": "https://www.bworldonline.com/feed/",
-    "origin": "[PHL]",
-    "language": "en",
-    "bias": 0,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate",
-      "technology"
     ]
   },
   {
@@ -1696,53 +1212,6 @@
     ]
   },
   {
-    "name": "OPEC News",
-    "url": "https://www.opec.org/opec_web/en/press_room/4655.htm",
-    "origin": "[INT]",
-    "language": "en",
-    "bias": 2,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 1,
-    "focus": [
-      "energy",
-      "economic",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "Haaretz Business",
-    "url": "https://www.haaretz.com/srv/feed?path=/business",
-    "origin": "[ISR]",
-    "language": "en",
-    "bias": -2,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate",
-      "energy"
-    ]
-  },
-  {
-    "name": "Arab News Business",
-    "url": "https://www.arabnews.com/taxonomy/term/4/feed",
-    "origin": "[SAU]",
-    "language": "en",
-    "bias": 2,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate",
-      "energy"
-    ]
-  },
-  {
     "name": "El País Economía",
     "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
     "origin": "[ESP]",
@@ -1756,21 +1225,6 @@
       "economic",
       "corporate",
       "technology"
-    ]
-  },
-  {
-    "name": "Silicon Republic",
-    "url": "https://www.siliconrepublic.com/feed/",
-    "origin": "[IRL]",
-    "language": "en",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "technology",
-      "corporate",
-      "financial"
     ]
   },
   {
@@ -1789,39 +1243,6 @@
     ]
   },
   {
-    "name": "RNZ Business",
-    "url": "https://www.rnz.co.nz/rss/business.xml",
-    "origin": "[NZL]",
-    "language": "en",
-    "bias": -1,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate",
-      "technology"
-    ]
-  },
-  {
-    "name": "Ekathimerini Greece",
-    "url": "https://www.ekathimerini.com/rss/",
-    "origin": "[GRC]",
-    "language": "en",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "financial",
-      "economic",
-      "corporate"
-    ]
-  },
-  {
     "name": "El Comercio Ecuador",
     "url": "https://www.elcomercio.com/feed/",
     "origin": "[ECU]",
@@ -1834,36 +1255,6 @@
       "political",
       "economic",
       "geopolitical"
-    ]
-  },
-  {
-    "name": "El País Uruguay",
-    "url": "https://www.elpais.com.uy/rss/",
-    "origin": "[URY]",
-    "language": "es",
-    "bias": 1,
-    "factual": 7,
-    "credibility": 70,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "Armando Info",
-    "url": "https://armando.info/feed/",
-    "origin": "[VEN]",
-    "language": "es",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 75,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
     ]
   },
   {
@@ -1880,41 +1271,6 @@
       "geopolitical",
       "economic",
       "health"
-    ]
-  },
-  {
-    "name": "Radio Sweden",
-    "url": "https://sverigesradio.se/topnyheter/rss",
-    "origin": "[SWE]",
-    "language": "sv",
-    "bias": 0,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "health",
-      "economic",
-      "corporate"
-    ]
-  },
-  {
-    "name": "NRK News",
-    "url": "https://www.nrk.no/toppsaker.rss",
-    "origin": "[NOR]",
-    "language": "no",
-    "bias": 0,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "health",
-      "economic",
-      "corporate",
-      "energy"
     ]
   },
   {
@@ -1936,23 +1292,6 @@
     ]
   },
   {
-    "name": "Dagens Næringsliv",
-    "url": "https://news.google.com/rss/search?q=site:dn.no&hl=no&gl=NO&ceid=NO:no",
-    "origin": "[NOR]",
-    "language": "no",
-    "bias": 0,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate",
-      "technology",
-      "energy"
-    ]
-  },
-  {
     "name": "DR Nyheder",
     "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder",
     "origin": "[DNK]",
@@ -1971,23 +1310,6 @@
     ]
   },
   {
-    "name": "Børsen Denmark",
-    "url": "https://news.google.com/rss/search?q=site:borsen.dk&hl=da&gl=DK&ceid=DK:da",
-    "origin": "[DNK]",
-    "language": "da",
-    "bias": 1,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate",
-      "technology",
-      "energy"
-    ]
-  },
-  {
     "name": "Politiken Denmark",
     "url": "https://news.google.com/rss/search?q=site:politiken.dk&hl=da&gl=DK&ceid=DK:da",
     "origin": "[DNK]",
@@ -2001,24 +1323,6 @@
       "geopolitical",
       "health",
       "economic"
-    ]
-  },
-  {
-    "name": "YLE News Finland",
-    "url": "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_NEWS",
-    "origin": "[FIN]",
-    "language": "fi",
-    "bias": 0,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "health",
-      "economic",
-      "corporate",
-      "technology"
     ]
   },
   {
@@ -2056,23 +1360,6 @@
     ]
   },
   {
-    "name": "Verslo Žinios Lithuania",
-    "url": "https://news.google.com/rss/search?q=site:vz.lt&hl=lt&gl=LT&ceid=LT:lt",
-    "origin": "[LTU]",
-    "language": "lt",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate",
-      "technology",
-      "energy"
-    ]
-  },
-  {
     "name": "BNS Lithuania",
     "url": "https://news.google.com/rss/search?q=site:bns.lt&hl=lt&gl=LT&ceid=LT:lt",
     "origin": "[LTU]",
@@ -2087,57 +1374,6 @@
       "economic",
       "corporate",
       "financial"
-    ]
-  },
-  {
-    "name": "ERR News Estonia",
-    "url": "https://www.err.ee/rss",
-    "origin": "[EST]",
-    "language": "en",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "corporate",
-      "health",
-      "technology"
-    ]
-  },
-  {
-    "name": "Postimees Estonia",
-    "url": "https://news.google.com/rss/search?q=site:postimees.ee&hl=et&gl=EE&ceid=EE:et",
-    "origin": "[EST]",
-    "language": "et",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "corporate",
-      "health"
-    ]
-  },
-  {
-    "name": "Gulf Daily News Bahrain",
-    "url": "https://www.gdnonline.com/Rss",
-    "origin": "[BHR]",
-    "language": "en",
-    "bias": 1,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "financial",
-      "energy"
     ]
   },
   {
@@ -2157,22 +1393,6 @@
     ]
   },
   {
-    "name": "Médias24 Morocco",
-    "url": "https://medias24.com/feed/",
-    "origin": "[MAR]",
-    "language": "fr",
-    "bias": 0,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "political",
-      "corporate"
-    ]
-  },
-  {
     "name": "UN News",
     "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
     "origin": "[INT]",
@@ -2184,46 +1404,6 @@
     "focus": [
       "geopolitical",
       "political",
-      "health"
-    ]
-  },
-  {
-    "name": "OECD Newsroom",
-    "url": "https://www.oecd.org/newsroom/rss",
-    "origin": "[INT]",
-    "language": "en",
-    "bias": 0,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 1,
-    "focus": [
-      "economic",
-      "financial"
-    ]
-  },
-  {
-    "name": "New England Journal of Medicine",
-    "url": "https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss",
-    "origin": "[INT]",
-    "language": "en",
-    "bias": 0,
-    "factual": 10,
-    "credibility": 10,
-    "tier": 1,
-    "focus": [
-      "health"
-    ]
-  },
-  {
-    "name": "The Lancet",
-    "url": "https://www.thelancet.com/rssfeed/lancet_online.xml",
-    "origin": "[INT]",
-    "language": "en",
-    "bias": 0,
-    "factual": 10,
-    "credibility": 10,
-    "tier": 1,
-    "focus": [
       "health"
     ]
   },
@@ -2264,20 +1444,6 @@
     "factual": 9,
     "credibility": 9,
     "tier": 2,
-    "focus": [
-      "financial",
-      "economic"
-    ]
-  },
-  {
-    "name": "Wall Street Journal Markets",
-    "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
-    "origin": "[INT]",
-    "language": "en",
-    "bias": 1,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 1,
     "focus": [
       "financial",
       "economic"
@@ -2330,53 +1496,6 @@
     ]
   },
   {
-    "name": "Asharq Al-Awsat",
-    "url": "https://aawsat.com/feed",
-    "origin": "[SAU]",
-    "language": "ar",
-    "bias": 3,
-    "factual": 7,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "financial"
-    ]
-  },
-  {
-    "name": "Asharq Al-Awsat English",
-    "url": "https://english.aawsat.com/feed",
-    "origin": "[SAU]",
-    "language": "en",
-    "bias": 3,
-    "factual": 7,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "financial"
-    ]
-  },
-  {
-    "name": "Télam (Google News RSS)",
-    "url": "https://news.google.com/rss/search?q=site:telam.com.ar&hl=es-419&gl=AR&ceid=AR:es",
-    "origin": "[ARG]",
-    "language": "es",
-    "bias": 6,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
     "name": "Argentina.gob.ar Noticias",
     "url": "https://news.google.com/rss/search?q=site:argentina.gob.ar&hl=es-419&gl=AR&ceid=AR:es",
     "origin": "[ARG]",
@@ -2403,36 +1522,6 @@
       "political",
       "geopolitical",
       "health",
-      "economic"
-    ]
-  },
-  {
-    "name": "AZERTAC (Azerbaijan State Telegraph Agency)",
-    "url": "https://azertag.az/rss",
-    "origin": "[AZE]",
-    "language": "az",
-    "bias": 9,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
-    "name": "AZERTAC English",
-    "url": "https://azertag.az/en/rss",
-    "origin": "[AZE]",
-    "language": "en",
-    "bias": 9,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
       "economic"
     ]
   },
@@ -2464,21 +1553,6 @@
       "political",
       "geopolitical",
       "economic"
-    ]
-  },
-  {
-    "name": "Interfax Azerbaijan",
-    "url": "https://news.google.com/rss/search?q=site:interfax.az&hl=az&gl=AZ&ceid=AZ:az",
-    "origin": "[AZE]",
-    "language": "az",
-    "bias": 7,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "financial"
     ]
   },
   {
@@ -2528,36 +1602,6 @@
     ]
   },
   {
-    "name": "Bdnews24",
-    "url": "https://bdnews24.com/rss.xml",
-    "origin": "[BGD]",
-    "language": "en",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
-    "name": "The Business Standard Bangladesh",
-    "url": "https://www.tbsnews.net/rss.xml",
-    "origin": "[BGD]",
-    "language": "en",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate"
-    ]
-  },
-  {
     "name": "BNR - Bulgarian National Radio",
     "url": "https://news.google.com/rss/search?q=site:bnr.bg&hl=bg&gl=BG&ceid=BG:bg",
     "origin": "[BGR]",
@@ -2584,49 +1628,6 @@
     "focus": [
       "political",
       "economic"
-    ]
-  },
-  {
-    "name": "Dnevnik",
-    "url": "https://news.google.com/rss/search?q=site:dnevnik.bg&hl=bg&gl=BG&ceid=BG:bg",
-    "origin": "[BGR]",
-    "language": "bg",
-    "bias": 4,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "financial"
-    ]
-  },
-  {
-    "name": "Mediapool",
-    "url": "https://news.google.com/rss/search?q=site:mediapool.bg&hl=bg&gl=BG&ceid=BG:bg",
-    "origin": "[BGR]",
-    "language": "bg",
-    "bias": 3,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "Bahrain Television (BTV News)",
-    "url": "https://news.google.com/rss/search?q=site:btv.bh&hl=ar&gl=BH&ceid=BH:ar",
-    "origin": "[BHR]",
-    "language": "ar",
-    "bias": 9,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical"
     ]
   },
   {
@@ -2660,21 +1661,6 @@
     ]
   },
   {
-    "name": "Bahrain This Week",
-    "url": "https://news.google.com/rss/search?q=site:bahrainthisweek.com&hl=en-US&gl=BH&ceid=BH:en",
-    "origin": "[BHR]",
-    "language": "en",
-    "bias": 5,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 2,
-    "focus": [
-      "economic",
-      "corporate",
-      "financial"
-    ]
-  },
-  {
     "name": "Página Siete",
     "url": "https://www.paginasiete.bo",
     "origin": "[BOL]",
@@ -2690,22 +1676,6 @@
     ]
   },
   {
-    "name": "Agência Nacional de Telecomunicações (Anatel) — skipped, not a news outlet",
-    "url": "https://news.google.com/rss/search?q=site:agenciabrasil.ebc.com.br&hl=pt-BR&gl=BR&ceid=BR:pt",
-    "origin": "[BRA]",
-    "language": "pt",
-    "bias": 5,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "health"
-    ]
-  },
-  {
     "name": "Agencia EFE Chile",
     "url": "https://news.google.com/rss/search?q=site:efe.com+chile&hl=es&gl=CL&ceid=CL:es",
     "origin": "[CHL]",
@@ -2714,38 +1684,6 @@
     "factual": 9,
     "credibility": 9,
     "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "corporate"
-    ]
-  },
-  {
-    "name": "TVN Noticias",
-    "url": "https://news.google.com/rss/search?q=site:tvn.cl&hl=es&gl=CL&ceid=CL:es",
-    "origin": "[CHL]",
-    "language": "es",
-    "bias": 5,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "health"
-    ]
-  },
-  {
-    "name": "CNN Chile",
-    "url": "https://news.google.com/rss/search?q=site:cnnchile.com&hl=es&gl=CL&ceid=CL:es",
-    "origin": "[CHL]",
-    "language": "es",
-    "bias": 5,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
     "focus": [
       "political",
       "geopolitical",
@@ -2826,20 +1764,6 @@
     ]
   },
   {
-    "name": "The Post Newspaper Cameroon",
-    "url": "https://news.google.com/rss/search?q=site:thepostwebedition.com&hl=en-US&gl=CM&ceid=CM:en",
-    "origin": "[CMR]",
-    "language": "en",
-    "bias": 4,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "Colprensa",
     "url": "https://news.google.com/rss/search?q=site:colprensa.com&hl=es&gl=CO&ceid=CO:es",
     "origin": "[COL]",
@@ -2884,20 +1808,6 @@
     ]
   },
   {
-    "name": "Diario Extra",
-    "url": "https://news.google.com/rss/search?q=site:diarioextra.com&hl=es&gl=CR&ceid=CR:es",
-    "origin": "[CRI]",
-    "language": "es",
-    "bias": 4,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "Teletica Noticias",
     "url": "https://news.google.com/rss/search?q=site:teletica.com&hl=es&gl=CR&ceid=CR:es",
     "origin": "[CRI]",
@@ -2909,38 +1819,6 @@
     "focus": [
       "political",
       "geopolitical"
-    ]
-  },
-  {
-    "name": "Czech Television (ČT24)",
-    "url": "https://news.google.com/rss/search?q=site:ct24.cz&hl=cs&gl=CZ&ceid=CZ:cs",
-    "origin": "[CZE]",
-    "language": "cs",
-    "bias": 5,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "health"
-    ]
-  },
-  {
-    "name": "Hospodářské noviny (HN)",
-    "url": "https://news.google.com/rss/search?q=site:hn.cz&hl=cs&gl=CZ&ceid=CZ:cs",
-    "origin": "[CZE]",
-    "language": "cs",
-    "bias": 6,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate",
-      "political"
     ]
   },
   {
@@ -2976,22 +1854,6 @@
     ]
   },
   {
-    "name": "TV 2 Nyheder",
-    "url": "https://news.google.com/rss/search?q=site:nyheder.tv2.dk&hl=da&gl=DK&ceid=DK:da",
-    "origin": "[DNK]",
-    "language": "da",
-    "bias": 5,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "health"
-    ]
-  },
-  {
     "name": "Acento",
     "url": "https://news.google.com/rss/search?q=site:acento.com.do&hl=es&gl=DO&ceid=DO:es",
     "origin": "[DOM]",
@@ -3004,36 +1866,6 @@
       "political",
       "geopolitical",
       "economic"
-    ]
-  },
-  {
-    "name": "El Caribe",
-    "url": "https://news.google.com/rss/search?q=site:elcaribe.com.do&hl=es&gl=DO&ceid=DO:es",
-    "origin": "[DOM]",
-    "language": "es",
-    "bias": 6,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "Diario Libre",
-    "url": "https://news.google.com/rss/search?q=site:diariolibre.com&hl=es&gl=DO&ceid=DO:es",
-    "origin": "[DOM]",
-    "language": "es",
-    "bias": 5,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "financial"
     ]
   },
   {
@@ -3081,49 +1913,6 @@
     ]
   },
   {
-    "name": "Diario Expreso",
-    "url": "https://news.google.com/rss/search?q=site:expreso.ec&hl=es&gl=EC&ceid=EC:es",
-    "origin": "[ECU]",
-    "language": "es",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic"
-    ]
-  },
-  {
-    "name": "Ecuavisa",
-    "url": "https://news.google.com/rss/search?q=site:ecuavisa.com&hl=es&gl=EC&ceid=EC:es",
-    "origin": "[ECU]",
-    "language": "es",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
-    "name": "Middle East News Agency (MENA)",
-    "url": "https://www.mena.org.eg",
-    "origin": "[EGY]",
-    "language": "ar",
-    "bias": 8,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "Middle East News Agency (MENA) — English",
     "url": "https://news.google.com/rss/search?q=site:mena.org.eg&hl=en-US&gl=EG&ceid=EG:en",
     "origin": "[EGY]",
@@ -3149,50 +1938,6 @@
     "focus": [
       "political",
       "economic"
-    ]
-  },
-  {
-    "name": "Egypt Independent",
-    "url": "https://egyptindependent.com/feed/",
-    "origin": "[EGY]",
-    "language": "en",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "Al-Shorouk News",
-    "url": "https://news.google.com/rss/search?q=site:shorouknews.com&hl=ar&gl=EG&ceid=EG:ar",
-    "origin": "[EGY]",
-    "language": "ar",
-    "bias": 6,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic"
-    ]
-  },
-  {
-    "name": "EFE",
-    "url": "https://www.efe.com/rss/",
-    "origin": "[ESP]",
-    "language": "es",
-    "bias": 5,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "corporate"
     ]
   },
   {
@@ -3226,22 +1971,6 @@
     ]
   },
   {
-    "name": "BNS (Baltic News Service)",
-    "url": "https://news.google.com/rss/search?q=site:bns.ee&hl=et&gl=EE&ceid=EE:et",
-    "origin": "[EST]",
-    "language": "et",
-    "bias": 5,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "corporate"
-    ]
-  },
-  {
     "name": "Addis Standard",
     "url": "https://news.google.com/rss/search?q=site:addisstandard.com&hl=en-US&gl=ET&ceid=ET:en",
     "origin": "[ETH]",
@@ -3272,37 +2001,6 @@
     ]
   },
   {
-    "name": "Ethiopia Insight",
-    "url": "https://news.google.com/rss/search?q=site:ethiopia-insight.com&hl=en-US&gl=ET&ceid=ET:en",
-    "origin": "[ETH]",
-    "language": "en",
-    "bias": 4,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
-    "name": "STT (Suomen Tietotoimisto)",
-    "url": "https://stt.fi/feed/",
-    "origin": "[FIN]",
-    "language": "fi",
-    "bias": 5,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "corporate"
-    ]
-  },
-  {
     "name": "PA Media (Press Association)",
     "url": "https://news.google.com/rss/search?q=site:pressassociation.com&hl=en-US&gl=GB&ceid=GB:en",
     "origin": "[GBR]",
@@ -3317,53 +2015,11 @@
     ]
   },
   {
-    "name": "Georgian Public Broadcaster (GPB) News",
-    "url": "https://1tv.ge",
-    "origin": "[GEO]",
-    "language": "ka",
-    "bias": 6,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "GPB First Channel News (English)",
-    "url": "https://1tv.ge/en",
-    "origin": "[GEO]",
-    "language": "en",
-    "bias": 6,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "Interpressnews",
     "url": "https://news.google.com/rss/search?q=site:interpressnews.ge&hl=ka&gl=GE&ceid=GE:ka",
     "origin": "[GEO]",
     "language": "ka",
     "bias": 5,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "Rustavi 2",
-    "url": "https://news.google.com/rss/search?q=site:rustavi2.ge&hl=ka&gl=GE&ceid=GE:ka",
-    "origin": "[GEO]",
-    "language": "ka",
-    "bias": 3,
     "factual": 6,
     "credibility": 6,
     "tier": 2,
@@ -3431,20 +2087,6 @@
     ]
   },
   {
-    "name": "Athens News Agency English",
-    "url": "https://news.google.com/rss/search?q=site:amna.gr&hl=en-US&gl=GR&ceid=GR:en",
-    "origin": "[GRC]",
-    "language": "en",
-    "bias": 6,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "ERT News (Ellinikí Radiofonía Tileórasi)",
     "url": "https://news.google.com/rss/search?q=site:ert.gr&hl=el&gl=GR&ceid=GR:el",
     "origin": "[GRC]",
@@ -3459,21 +2101,6 @@
     ]
   },
   {
-    "name": "Kathimerini",
-    "url": "https://news.google.com/rss/search?q=site:kathimerini.gr&hl=el&gl=GR&ceid=GR:el",
-    "origin": "[GRC]",
-    "language": "el",
-    "bias": 6,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
     "name": "政府新聞網 (Hong Kong Government News — Chinese)",
     "url": "https://news.google.com/rss/search?q=site:info.gov.hk&hl=zh-HK&gl=HK&ceid=HK:zh",
     "origin": "[HKG]",
@@ -3485,21 +2112,6 @@
     "focus": [
       "political",
       "geopolitical"
-    ]
-  },
-  {
-    "name": "HINA (Croatian News Agency)",
-    "url": "https://www.hina.hr",
-    "origin": "[HRV]",
-    "language": "hr",
-    "bias": 5,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
     ]
   },
   {
@@ -3533,36 +2145,6 @@
     ]
   },
   {
-    "name": "N1 Croatia",
-    "url": "https://news.google.com/rss/search?q=site:n1info.hr&hl=hr&gl=HR&ceid=HR:hr",
-    "origin": "[HRV]",
-    "language": "hr",
-    "bias": 4,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
-    "name": "N1 Croatia (English)",
-    "url": "https://news.google.com/rss/search?q=site:n1info.com/english/croatia&hl=en-US&gl=HR&ceid=HR:en",
-    "origin": "[HRV]",
-    "language": "en",
-    "bias": 4,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
     "name": "Duna Médiaszolgáltató (Duna/M1 News)",
     "url": "https://news.google.com/rss/search?q=site:hirado.hu&hl=hu&gl=HU&ceid=HU:hu",
     "origin": "[HUN]",
@@ -3578,40 +2160,10 @@
     ]
   },
   {
-    "name": "Telex",
-    "url": "https://telex.hu/rss",
-    "origin": "[HUN]",
-    "language": "hu",
-    "bias": 3,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
     "name": "HVG (Heti Világgazdaság)",
     "url": "https://hvg.hu/rss",
     "origin": "[HUN]",
     "language": "hu",
-    "bias": 3,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "financial"
-    ]
-  },
-  {
-    "name": "HVG English",
-    "url": "https://news.google.com/rss/search?q=site:hvg.hu/english&hl=en-US&gl=HU&ceid=HU:en",
-    "origin": "[HUN]",
-    "language": "en",
     "bias": 3,
     "factual": 8,
     "credibility": 8,
@@ -3653,21 +2205,6 @@
     ]
   },
   {
-    "name": "Tempo",
-    "url": "https://news.google.com/rss/search?q=site:tempo.co&hl=id&gl=ID&ceid=ID:id",
-    "origin": "[IDN]",
-    "language": "id",
-    "bias": 4,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
     "name": "Doordarshan News",
     "url": "https://news.google.com/rss/search?q=site:ddnews.gov.in&hl=en-US&gl=IN&ceid=IN:en",
     "origin": "[IND]",
@@ -3681,20 +2218,6 @@
       "geopolitical",
       "economic",
       "health"
-    ]
-  },
-  {
-    "name": "IRNA (Islamic Republic News Agency)",
-    "url": "https://en.irna.ir/rss",
-    "origin": "[IRN]",
-    "language": "en",
-    "bias": 9,
-    "factual": 5,
-    "credibility": 5,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical"
     ]
   },
   {
@@ -3712,20 +2235,6 @@
     ]
   },
   {
-    "name": "ISNA (Iranian Students' News Agency) English",
-    "url": "https://news.google.com/rss/search?q=site:en.isna.ir&hl=en-US&gl=IR&ceid=IR:en",
-    "origin": "[IRN]",
-    "language": "en",
-    "bias": 8,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "خبرگزاری ایسنا",
     "url": "https://www.isna.ir/rss",
     "origin": "[IRN]",
@@ -3734,34 +2243,6 @@
     "factual": 6,
     "credibility": 6,
     "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "Iraqi News Agency (INA)",
-    "url": "https://www.ina.iq",
-    "origin": "[IRQ]",
-    "language": "ar",
-    "bias": 8,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "Iraqi News Agency (INA) - English",
-    "url": "https://www.ina.iq/eng",
-    "origin": "[IRQ]",
-    "language": "en",
-    "bias": 8,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 1,
     "focus": [
       "political",
       "geopolitical"
@@ -3825,20 +2306,6 @@
     ]
   },
   {
-    "name": "Jordan Broadcasting Corporation — JBC News",
-    "url": "https://news.google.com/rss/search?q=site:jbc.jo&hl=ar&gl=JO&ceid=JO:ar",
-    "origin": "[JOR]",
-    "language": "ar",
-    "bias": 8,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "Al-Ghad",
     "url": "https://news.google.com/rss/search?q=site:alghad.com&hl=ar&gl=JO&ceid=JO:ar",
     "origin": "[JOR]",
@@ -3877,36 +2344,6 @@
     "bias": 6,
     "factual": 7,
     "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "Tengrinews (English)",
-    "url": "https://en.tengrinews.kz/rss/news/",
-    "origin": "[KAZ]",
-    "language": "en",
-    "bias": 6,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "Daily Nation",
-    "url": "https://nation.africa/kenya",
-    "origin": "[KEN]",
-    "language": "en",
-    "bias": 5,
-    "factual": 8,
-    "credibility": 8,
     "tier": 2,
     "focus": [
       "political",
@@ -3958,21 +2395,6 @@
     ]
   },
   {
-    "name": "Al-Qabas",
-    "url": "https://news.google.com/rss/search?q=site:alqabas.com&hl=ar&gl=KW&ceid=KW:ar",
-    "origin": "[KWT]",
-    "language": "ar",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "financial"
-    ]
-  },
-  {
     "name": "Al-Rai Kuwait",
     "url": "https://news.google.com/rss/search?q=site:alraimedia.com&hl=ar&gl=KW&ceid=KW:ar",
     "origin": "[KWT]",
@@ -3984,20 +2406,6 @@
     "focus": [
       "political",
       "geopolitical",
-      "economic"
-    ]
-  },
-  {
-    "name": "Al-Anba Kuwait",
-    "url": "https://news.google.com/rss/search?q=site:alanba.com.kw&hl=ar&gl=KW&ceid=KW:ar",
-    "origin": "[KWT]",
-    "language": "ar",
-    "bias": 6,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 2,
-    "focus": [
-      "political",
       "economic"
     ]
   },
@@ -4030,20 +2438,6 @@
     ]
   },
   {
-    "name": "LBCI News",
-    "url": "https://news.google.com/rss/search?q=site:lbci.com&hl=ar&gl=LB&ceid=LB:ar",
-    "origin": "[LBN]",
-    "language": "ar",
-    "bias": 6,
-    "factual": 6,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "Sri Lanka Rupavahini Corporation News",
     "url": "https://rupavahini.lk/feed/",
     "origin": "[LKA]",
@@ -4054,35 +2448,6 @@
     "tier": 1,
     "focus": [
       "political",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "Sri Lanka Broadcasting Corporation (SLBC)",
-    "url": "https://news.google.com/rss/search?q=site:slbc.lk&hl=en-US&gl=LK&ceid=LK:en",
-    "origin": "[LKA]",
-    "language": "si",
-    "bias": 7,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "Daily Mirror Sri Lanka",
-    "url": "https://www.dailymirror.lk/rss.php",
-    "origin": "[LKA]",
-    "language": "en",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
       "geopolitical"
     ]
   },
@@ -4099,21 +2464,6 @@
       "political",
       "economic",
       "geopolitical"
-    ]
-  },
-  {
-    "name": "LRT (Lietuvos nacionalinis radijas ir televizija)",
-    "url": "https://www.lrt.lt/?rss",
-    "origin": "[LTU]",
-    "language": "lt",
-    "bias": 5,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
     ]
   },
   {
@@ -4147,21 +2497,6 @@
     ]
   },
   {
-    "name": "LSM.lv English",
-    "url": "https://eng.lsm.lv/rss/",
-    "origin": "[LVA]",
-    "language": "en",
-    "bias": 5,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
     "name": "Delfi.lv",
     "url": "https://news.google.com/rss/search?q=site:delfi.lv&hl=lv&gl=LV&ceid=LV:lv",
     "origin": "[LVA]",
@@ -4174,21 +2509,6 @@
       "political",
       "economic",
       "technology"
-    ]
-  },
-  {
-    "name": "MAP — Maghreb Arabe Presse",
-    "url": "https://www.mapnews.ma",
-    "origin": "[MAR]",
-    "language": "fr",
-    "bias": 8,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
     ]
   },
   {
@@ -4207,56 +2527,11 @@
     ]
   },
   {
-    "name": "Le Matin",
-    "url": "https://news.google.com/rss/search?q=site:lematin.ma&hl=fr&gl=MA&ceid=MA:fr",
-    "origin": "[MAR]",
-    "language": "fr",
-    "bias": 7,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "L'Économiste",
     "url": "https://news.google.com/rss/search?q=site:leconomiste.com&hl=fr&gl=MA&ceid=MA:fr",
     "origin": "[MAR]",
     "language": "fr",
     "bias": 6,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic",
-      "corporate"
-    ]
-  },
-  {
-    "name": "Notimex",
-    "url": "https://news.google.com/rss/search?q=site:notimex.com.mx&hl=es&gl=MX&ceid=MX:es",
-    "origin": "[MEX]",
-    "language": "es",
-    "bias": 7,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
-    "name": "El Economista Mexico",
-    "url": "https://news.google.com/rss/search?q=site:eleconomista.com.mx&hl=es&gl=MX&ceid=MX:es",
-    "origin": "[MEX]",
-    "language": "es",
-    "bias": 5,
     "factual": 8,
     "credibility": 8,
     "tier": 2,
@@ -4327,21 +2602,6 @@
     ]
   },
   {
-    "name": "The Cable Nigeria",
-    "url": "https://www.thecable.ng/feed",
-    "origin": "[NGA]",
-    "language": "en",
-    "bias": 4,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
     "name": "NRC Handelsblad",
     "url": "https://www.nrc.nl/rss/",
     "origin": "[NLD]",
@@ -4399,22 +2659,6 @@
     "focus": [
       "political",
       "economic"
-    ]
-  },
-  {
-    "name": "Newsroom NZ",
-    "url": "https://www.newsroom.co.nz/feed",
-    "origin": "[NZL]",
-    "language": "en",
-    "bias": 4,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical",
-      "health"
     ]
   },
   {
@@ -4489,34 +2733,6 @@
     ]
   },
   {
-    "name": "El Panamá América",
-    "url": "https://news.google.com/rss/search?q=site:epasa.com&hl=es&gl=PA&ceid=PA:es",
-    "origin": "[PAN]",
-    "language": "es",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic"
-    ]
-  },
-  {
-    "name": "Telemetro Reporta",
-    "url": "https://news.google.com/rss/search?q=site:telemetro.com&hl=es&gl=PA&ceid=PA:es",
-    "origin": "[PAN]",
-    "language": "es",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "Andina",
     "url": "https://andina.pe/agencia/rss.aspx",
     "origin": "[PER]",
@@ -4532,41 +2748,11 @@
     ]
   },
   {
-    "name": "RPP Noticias",
-    "url": "https://rpp.pe/rss",
-    "origin": "[PER]",
-    "language": "es",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "Andina (English)",
     "url": "https://news.google.com/rss/search?q=site:andina.pe&hl=en-US&gl=PE&ceid=PE:en",
     "origin": "[PER]",
     "language": "en",
     "bias": 6,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
-    "name": "Philippine News Agency",
-    "url": "https://www.pna.gov.ph/rss/articles",
-    "origin": "[PHL]",
-    "language": "en",
-    "bias": 7,
     "factual": 7,
     "credibility": 7,
     "tier": 1,
@@ -4589,35 +2775,6 @@
       "political",
       "geopolitical",
       "economic"
-    ]
-  },
-  {
-    "name": "Rzeczpospolita",
-    "url": "https://news.google.com/rss/search?q=site:rp.pl&hl=pl&gl=PL&ceid=PL:pl",
-    "origin": "[POL]",
-    "language": "pl",
-    "bias": 6,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "financial",
-      "economic"
-    ]
-  },
-  {
-    "name": "Polsat News",
-    "url": "https://news.google.com/rss/search?q=site:polsatnews.pl&hl=pl&gl=PL&ceid=PL:pl",
-    "origin": "[POL]",
-    "language": "pl",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
     ]
   },
   {
@@ -4651,21 +2808,6 @@
     ]
   },
   {
-    "name": "G4Media",
-    "url": "https://news.google.com/rss/search?q=site:g4media.ro&hl=ro&gl=RO&ceid=RO:ro",
-    "origin": "[ROU]",
-    "language": "ro",
-    "bias": 4,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
     "name": "Mediafax",
     "url": "https://news.google.com/rss/search?q=site:mediafax.ro&hl=ro&gl=RO&ceid=RO:ro",
     "origin": "[ROU]",
@@ -4678,20 +2820,6 @@
       "political",
       "economic",
       "corporate"
-    ]
-  },
-  {
-    "name": "Politico Romania (Spotmedia)",
-    "url": "https://news.google.com/rss/search?q=site:spotmedia.ro&hl=ro&gl=RO&ceid=RO:ro",
-    "origin": "[ROU]",
-    "language": "ro",
-    "bias": 4,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 3,
-    "focus": [
-      "political",
-      "geopolitical"
     ]
   },
   {
@@ -4753,21 +2881,6 @@
     ]
   },
   {
-    "name": "APS - Agence de Presse Sénégalaise",
-    "url": "https://aps.sn/feed/",
-    "origin": "[SEN]",
-    "language": "fr",
-    "bias": 7,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
     "name": "Le Soleil",
     "url": "https://news.google.com/rss/search?q=site:lesoleil.sn&hl=fr&gl=SN&ceid=SN:fr",
     "origin": "[SEN]",
@@ -4785,20 +2898,6 @@
   {
     "name": "Sud Quotidien",
     "url": "https://news.google.com/rss/search?q=site:sudquotidien.sn&hl=fr&gl=SN&ceid=SN:fr",
-    "origin": "[SEN]",
-    "language": "fr",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic"
-    ]
-  },
-  {
-    "name": "L'Observateur Sénégal",
-    "url": "https://news.google.com/rss/search?q=site:lobservateur.sn&hl=fr&gl=SN&ceid=SN:fr",
     "origin": "[SEN]",
     "language": "fr",
     "bias": 5,
@@ -4848,51 +2947,6 @@
     "bias": 3,
     "factual": 7,
     "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
-    "name": "Nova S",
-    "url": "https://news.google.com/rss/search?q=site:novas.rs&hl=sr&gl=RS&ceid=RS:sr",
-    "origin": "[SRB]",
-    "language": "sr",
-    "bias": 4,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "RTVS (Rozhlas a televízia Slovenska) – správy",
-    "url": "https://news.google.com/rss/search?q=site:rtvs.sk&hl=sk&gl=SK&ceid=SK:sk",
-    "origin": "[SVK]",
-    "language": "sk",
-    "bias": 5,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic"
-    ]
-  },
-  {
-    "name": "SME",
-    "url": "https://feeds.sme.sk/rss/rss.asp?id=1",
-    "origin": "[SVK]",
-    "language": "sk",
-    "bias": 3,
-    "factual": 8,
-    "credibility": 8,
     "tier": 2,
     "focus": [
       "political",
@@ -4963,22 +3017,6 @@
     ]
   },
   {
-    "name": "SR Ekot (Sveriges Radio)",
-    "url": "https://api.sr.se/api/rss/program/83",
-    "origin": "[SWE]",
-    "language": "sv",
-    "bias": 5,
-    "factual": 9,
-    "credibility": 9,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "health"
-    ]
-  },
-  {
     "name": "Thai PBS",
     "url": "https://news.google.com/rss/search?q=site:thaipbs.or.th&hl=th&gl=TH&ceid=TH:th",
     "origin": "[THA]",
@@ -5009,20 +3047,6 @@
     ]
   },
   {
-    "name": "TAP - Tunis Afrique Presse",
-    "url": "https://news.google.com/rss/search?q=site:tap.info.tn&hl=ar&gl=TN&ceid=TN:ar",
-    "origin": "[TUN]",
-    "language": "ar",
-    "bias": 8,
-    "factual": 6,
-    "credibility": 6,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "TAP - Tunis Afrique Presse (French)",
     "url": "https://news.google.com/rss/search?q=site:tap.info.tn&hl=fr&gl=TN&ceid=TN:fr",
     "origin": "[TUN]",
@@ -5034,34 +3058,6 @@
     "focus": [
       "political",
       "geopolitical"
-    ]
-  },
-  {
-    "name": "Mosaique FM",
-    "url": "https://news.google.com/rss/search?q=site:mosaiquefm.net&hl=ar&gl=TN&ceid=TN:ar",
-    "origin": "[TUN]",
-    "language": "ar",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic"
-    ]
-  },
-  {
-    "name": "Businessnews.com.tn",
-    "url": "https://news.google.com/rss/search?q=site:businessnews.com.tn&hl=fr&gl=TN&ceid=TN:fr",
-    "origin": "[TUN]",
-    "language": "fr",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "financial",
-      "economic"
     ]
   },
   {
@@ -5138,22 +3134,6 @@
     ]
   },
   {
-    "name": "Uganda Radio Network (URN)",
-    "url": "https://ugandaradionetwork.net",
-    "origin": "[UGA]",
-    "language": "en",
-    "bias": 5,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical",
-      "economic",
-      "health"
-    ]
-  },
-  {
     "name": "Uganda Broadcasting Corporation (UBC News)",
     "url": "https://news.google.com/rss/search?q=site:ubc.go.ug&hl=en-US&gl=UG&ceid=UG:en",
     "origin": "[UGA]",
@@ -5166,38 +3146,6 @@
       "political",
       "geopolitical",
       "economic",
-      "health"
-    ]
-  },
-  {
-    "name": "Daily Monitor",
-    "url": "https://www.monitor.co.ug/uganda/rss",
-    "origin": "[UGA]",
-    "language": "en",
-    "bias": 4,
-    "factual": 7,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical",
-      "health"
-    ]
-  },
-  {
-    "name": "New Vision",
-    "url": "https://www.newvision.co.ug/rss",
-    "origin": "[UGA]",
-    "language": "en",
-    "bias": 7,
-    "factual": 6,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "geopolitical",
       "health"
     ]
   },
@@ -5246,20 +3194,6 @@
     ]
   },
   {
-    "name": "Agencia Nacional de Noticias (ANDES/SEPREDI)",
-    "url": "https://news.google.com/rss/search?q=site:presidencia.gub.uy&hl=es&gl=UY&ceid=UY:es",
-    "origin": "[URY]",
-    "language": "es",
-    "bias": 6,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "El Observador",
     "url": "https://news.google.com/rss/search?q=site:elobservador.com.uy&hl=es&gl=UY&ceid=UY:es",
     "origin": "[URY]",
@@ -5286,21 +3220,6 @@
     "focus": [
       "political",
       "economic"
-    ]
-  },
-  {
-    "name": "Búsqueda",
-    "url": "https://news.google.com/rss/search?q=site:busqueda.com.uy&hl=es&gl=UY&ceid=UY:es",
-    "origin": "[URY]",
-    "language": "es",
-    "bias": 6,
-    "factual": 8,
-    "credibility": 8,
-    "tier": 2,
-    "focus": [
-      "political",
-      "economic",
-      "financial"
     ]
   },
   {
@@ -5348,20 +3267,6 @@
     ]
   },
   {
-    "name": "VTV – Venezolana de Televisión",
-    "url": "https://news.google.com/rss/search?q=site:vtv.gob.ve&hl=es&gl=VE&ceid=VE:es",
-    "origin": "[VEN]",
-    "language": "es",
-    "bias": 9,
-    "factual": 3,
-    "credibility": 3,
-    "tier": 1,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "Efecto Cocuyo",
     "url": "https://news.google.com/rss/search?q=site:efectococuyo.com&hl=es&gl=VE&ceid=VE:es",
     "origin": "[VEN]",
@@ -5374,20 +3279,6 @@
       "political",
       "geopolitical",
       "health"
-    ]
-  },
-  {
-    "name": "Runrunes",
-    "url": "https://news.google.com/rss/search?q=site:runrun.es&hl=es&gl=VE&ceid=VE:es",
-    "origin": "[VEN]",
-    "language": "es",
-    "bias": 4,
-    "factual": 7,
-    "credibility": 7,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
     ]
   },
   {
@@ -5421,20 +3312,6 @@
     ]
   },
   {
-    "name": "Yemen Press Agency",
-    "url": "https://news.google.com/rss/search?q=site:yemenpress.org&hl=ar&gl=YE&ceid=YE:ar",
-    "origin": "[YEM]",
-    "language": "ar",
-    "bias": 7,
-    "factual": 5,
-    "credibility": 5,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
     "name": "Al-Ayyam Yemen",
     "url": "https://news.google.com/rss/search?q=site:alayyam.info&hl=ar&gl=YE&ceid=YE:ar",
     "origin": "[YEM]",
@@ -5456,20 +3333,6 @@
     "bias": 6,
     "factual": 5,
     "credibility": 5,
-    "tier": 2,
-    "focus": [
-      "political",
-      "geopolitical"
-    ]
-  },
-  {
-    "name": "Yemen Observer",
-    "url": "https://news.google.com/rss/search?q=site:yemenobserver.com&hl=en-US&gl=YE&ceid=YE:en",
-    "origin": "[YEM]",
-    "language": "en",
-    "bias": 5,
-    "factual": 6,
-    "credibility": 6,
     "tier": 2,
     "focus": [
       "political",
